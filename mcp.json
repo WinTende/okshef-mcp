@@ -8,6 +8,9 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://okshef.com/oauth/authorize",
+            "tokenUrl": "https://okshef.com/oauth/token",
+            "registrationUrl": "https://okshef.com/oauth/register",
             "client": {
               "mode": "dcr"
             }
