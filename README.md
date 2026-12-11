@@ -1,32 +1,32 @@
-<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="FOPilot"></p>
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="OkShef"></p>
 
-# FOPilot
+# OkShef
 
 Nova Poshta waybills, Prom, Rozetka and Horoshop orders, Checkbox receipts and monobank statements for Ukrainian online sellers.
 
-FOPilot is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server. There is nothing to
+OkShef is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server. There is nothing to
 install: add the URL to your AI client and sign in.
 
 ```
-https://fopilot.com.ua/mcp
+https://okshef.com/mcp
 ```
 
-- Website: https://fopilot.com.ua/en · Documentation: https://fopilot.com.ua/en/docs
+- Website: https://okshef.com/en · Documentation: https://okshef.com/en/docs
 - Transport: Streamable HTTP · Authorization: OAuth 2.1 (dynamic client registration, PKCE)
 - Sign-in: e-mail code, Google or GitHub. A free plan is available; plans and limits are on the website.
 
 ## Connect
 
-**Claude (web, desktop, mobile).** Settings → Connectors → Add custom connector → paste the URL → Connect.
-Step by step: https://fopilot.com.ua/en/docs/connect-claude
+**Claude (web, desktop, mobile).** Customize → Connectors → Add custom connector → paste the URL → Connect.
+Step by step: https://okshef.com/en/docs/connect-claude
 
-**ChatGPT.** Settings → Apps & Connectors → add a connector with the URL (developer mode).
-Step by step: https://fopilot.com.ua/en/docs/connect-chatgpt
+**ChatGPT.** chatgpt.com/plugins → + → Add custom MCP server → paste the URL, choose OAuth, create the plugin and sign in.
+Step by step: https://okshef.com/en/docs/connect-chatgpt
 
 **Claude Code.**
 
 ```bash
-claude mcp add --transport http fopilot https://fopilot.com.ua/mcp
+claude mcp add --transport http okshef https://okshef.com/mcp
 ```
 
 **Cursor** (`~/.cursor/mcp.json` or `.cursor/mcp.json` in a project):
@@ -34,7 +34,7 @@ claude mcp add --transport http fopilot https://fopilot.com.ua/mcp
 ```json
 {
   "mcpServers": {
-    "fopilot": { "url": "https://fopilot.com.ua/mcp" }
+    "okshef": { "url": "https://okshef.com/mcp" }
   }
 }
 ```
@@ -44,7 +44,7 @@ claude mcp add --transport http fopilot https://fopilot.com.ua/mcp
 ```json
 {
   "servers": {
-    "fopilot": { "type": "http", "url": "https://fopilot.com.ua/mcp" }
+    "okshef": { "type": "http", "url": "https://okshef.com/mcp" }
   }
 }
 ```
@@ -94,7 +94,7 @@ Write tools change only the data of the signed-in account and ask for confirmati
 
 ## Safety
 
-FOPilot uses each service's official API with your own keys, stored encrypted. monobank is read-only: money is
+OkShef uses each service's official API with your own keys, stored encrypted. monobank is read-only: money is
 never moved. Fiscal receipts, closing a shift and deleting a waybill ask for confirmation first; bulk waybills
 start with a dry run. A demo mode lets you try every tool without real accounts.
 
@@ -112,16 +112,16 @@ documentation here are under the MIT license.
 
 ## Support and policies
 
-- Support: support@fopilot.com.ua · https://fopilot.com.ua/en/contact
-- Privacy policy: https://fopilot.com.ua/en/legal/privacy · Terms: https://fopilot.com.ua/en/legal/terms · Security: https://fopilot.com.ua/en/security
+- Support: support@okshef.com · https://okshef.com/en/contact
+- Privacy policy: https://okshef.com/en/legal/privacy · Terms: https://okshef.com/en/legal/terms · Security: https://okshef.com/en/security
 - Questions and bug reports are welcome in the issues of this repository.
 
 ## Українською
 
-FOPilot — ТТН Нової пошти, відстеження посилок, замовлення Prom, Rozetka і Хорошоп, чеки Checkbox (ПРРО) та виписка monobank для ФОП прямо в Claude, ChatGPT чи Cursor.
+OkShef — ТТН Нової пошти, відстеження посилок, замовлення Prom, Rozetka і Хорошоп, чеки Checkbox (ПРРО) та виписка monobank для ФОП прямо в Claude, ChatGPT чи Cursor.
 
-Підключення: додайте адресу `https://fopilot.com.ua/mcp` як власний конектор у своєму ШІ-клієнті та увійдіть в обліковий запис.
-Покрокові інструкції — https://fopilot.com.ua/docs.
+Підключення: додайте адресу `https://okshef.com/mcp` як власний конектор у своєму ШІ-клієнті та увійдіть в обліковий запис.
+Покрокові інструкції — https://okshef.com/docs.
 
 ---
 
